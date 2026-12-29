@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/brand/pet-labs-logo.png" width="120" alt="Pet Labs logo" />
+  <img src="docs/brand/image.png" width="120" alt="Pet Labs logo" />
 </p>
 
 <h1 align="center">Pet Labs</h1>
